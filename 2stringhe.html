@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calcolo stringhe</title>
+</head>
+<body>
+
+<h2>Unione di due stringhe</h2>
+
+<label>Prima stringa:</label><br>
+<input type="text" id="s1">
+<br><br>
+
+<label>Seconda stringa:</label><br>
+<input type="text" id="s2">
+<br><br>
+
+<button onclick="calcola()">Calcola</button>
+
+<h3>Risultati:</h3>
+<p id="maiuscolo"></p>
+<p id="minuscolo"></p>
+<p id="lunghezze"></p>
+
+<script>
+function calcola() {
+    let stringa1 = document.getElementById("s1").value;
+    let stringa2 = document.getElementById("s2").value;
+
+    // Unione
+    let unione = stringa1 + " " + stringa2;
+
+    // Maiuscolo e minuscolo
+    document.getElementById("maiuscolo").innerText =
+        "Maiuscolo: " + unione.toUpperCase();
+
+    document.getElementById("minuscolo").innerText =
+        "Minuscolo: " + unione.toLowerCase();
+
+    // Lunghezze senza parentesi
+    let lung1 = stringa1.length;
+    let lung2 = stringa2.length;
+
+    document.getElementById("lunghezze").innerText =
+        "Lunghezze: " + stringa1 + " " + lung1 + " , " +
+        stringa2 + " " + lung2;
+}
+</script>
+
+</body>
+</html>
+
+
